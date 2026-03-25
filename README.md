@@ -3,6 +3,8 @@
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Data Science](https://img.shields.io/badge/Data_Science-Intelligence-blue)
 
+![Visitantes](https://visitor-badge.laobi.icu/badge?page_id=AndersonParisotto.customer-analytics-sales-forecasting-olist)
+
 ## Objetivo
 Este projeto foca na inteligência de dados aplicada ao consumidor e na previsão de faturamento. Saímos da análise descritiva para a **análise preditiva e segmentação de mercado**.
 
